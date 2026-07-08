@@ -6,6 +6,19 @@ This Power BI dashboard analyzes healthcare operational performance, patient vis
 
 The goal of this project is to help healthcare leaders monitor key performance indicators, identify operational bottlenecks, and make data-driven decisions to improve patient care and efficiency.
 
+| Item | Details |
+|------|---------|
+| **Industry** | Healthcare |
+| **Role** | Senior Power BI Developer |
+| **Dashboard Type** | Healthcare Analytics Dashboard |
+| **Audience** | Healthcare Executives, Hospital Administrators, Department Managers, Clinical Operations Teams |
+| **Tools** | Power BI, Power Query, DAX |
+| **Data Source** | Electronic Health Records (EHR), Patient Encounters, Claims Data, Patient Satisfaction Surveys *(Sample Dataset)* |
+| **Skills** | Data Modeling, DAX, KPI Design, Executive Reporting, Healthcare Analytics, Data Visualization, Business Analysis, Stakeholder Communication |
+
+
+
+
 ## Business Problem
 
 Healthcare organizations often need a clear view of patient volume, department performance, cost drivers, and care outcomes. Without a centralized dashboard, it can be difficult to quickly identify trends, control costs, reduce readmissions, and improve patient experience.
