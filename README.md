@@ -16,8 +16,35 @@ The goal of this project is to help healthcare leaders monitor key performance i
 | **Data Source** | Electronic Health Records (EHR), Patient Encounters, Claims Data, Patient Satisfaction Surveys *(Sample Dataset)* |
 | **Skills** | Data Modeling, DAX, KPI Design, Executive Reporting, Healthcare Analytics, Data Visualization, Business Analysis, Stakeholder Communication |
 
+---
 
+## Dashboard Preview
 
+### Executive Overview
+
+![Executive Overview](images/01-executive-summary.png)
+
+- Provides a unified executive view of patient volume, monthly admissions, average age, and total billing across the hospital network.
+
+### Financial Analysis
+
+![Financial Analysis](images/02-financial-analysis.png)
+
+- Tracks billing performance by medical condition, provider, and month to highlight revenue drivers and insurance payer mix.
+
+### Clinical Operations
+
+![Clinical Operations](images/03-clinical-operations.png)
+
+- Monitors admission types, length of stay, and condition-level patient demand to support capacity planning and resource allocation.
+
+### Executive Recommendations
+
+![Executive Recommendations](images/04-executive-recommendations.png)
+
+- Surfaces strategic insights on chronic disease trends, emergency admissions, and discharge efficiency for leadership decision-making.
+
+---
 
 ## Business Problem
 
